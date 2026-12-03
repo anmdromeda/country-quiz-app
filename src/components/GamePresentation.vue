@@ -16,7 +16,9 @@
     </div>
 
     <div class="presentation__actions">
-      <base-button color="positive" @click="$emit('on-play')">PLAY</base-button>
+      <base-button color="positive" @click="$emit('on-play')">
+        START
+      </base-button>
     </div>
   </div>
 </template>

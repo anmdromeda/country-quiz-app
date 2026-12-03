@@ -6,7 +6,7 @@ type QuestionLabels = {
 
 const questionLabels = {
   [QuestionTypes.COUNTRY_CAPITAL]: 'Which of these is capital of',
-  [QuestionTypes.COUNTRY_FRONTIER]: 'borders with?',
+  [QuestionTypes.COUNTRY_FRONTIER]: 'share a border with?',
   [QuestionTypes.COUNTRY_REGION]: 'belongs to which region?',
   [QuestionTypes.FLAG_COUNTRY]: 'Which country does this flag belong to?',
   [QuestionTypes.POPULATION_COUNTRY]: 'Which country has more population?',

@@ -6,7 +6,9 @@
     @click="onClick"
   >
     <div class="base-game-button__content">
-      <div class="base-game-button__content__option">{{ option }}</div>
+      <div class="base-game-button__content__option notranslate">
+        {{ option }}
+      </div>
       <div v-if="answer" class="base-game-button__content__label">
         {{ answer.label }}
       </div>

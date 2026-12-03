@@ -23,7 +23,7 @@
 
     <div class="results__actions">
       <base-button outlined color="dark-blue" @click="$emit('on-try-again')"
-        >Try Again</base-button
+        >Retry</base-button
       >
     </div>
   </div>

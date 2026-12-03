@@ -13,18 +13,12 @@
         class="animate__animated game-wrapper__card"
       >
         <template v-if="currentView === ViewsEnum.GameBoard">
-          <button class="game-wrapper__back-btn" @click="handleInGameBack">
+          <button
+            class="game-wrapper__back-btn notranslate"
+            @click="handleInGameBack"
+          >
             <span class="material-icons"> arrow_back </span>
           </button>
-
-          <img
-            src="@/assets/img/svg/undraw_adventure_4hum_1.svg"
-            alt="World sphere"
-            class="game-wrapper__card__top-image"
-            width="162"
-            height="116"
-            loading="lazy"
-          />
         </template>
 
         <component
@@ -56,7 +50,7 @@
           outlined
           color="dark-blue"
           @click="getCountriesData"
-          >Try Again</base-button
+          >Retry</base-button
         >
       </div>
     </div>
@@ -297,7 +291,7 @@ body {
       font-weight: 700;
       line-height: 54px;
       letter-spacing: 0em;
-      text-align: left;
+      text-align: center;
       margin-bottom: 10px;
       text-transform: uppercase;
       color: #fff;
@@ -324,16 +318,6 @@ body {
         display: block;
         margin-left: auto;
         margin-right: auto;
-      }
-
-      &__top-image {
-        position: absolute;
-        right: -32px;
-        top: -80px;
-
-        @media screen and (max-width: 640px) {
-          display: none;
-        }
       }
     }
   }
