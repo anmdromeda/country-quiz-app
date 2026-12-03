@@ -1,6 +1,5 @@
 interface ApiCountry {
   name: string;
-  topLevelDomain: Array<string>;
   alpha2Code: string;
   alpha3Code: string;
   callingCodes: Array<string>;
@@ -11,8 +10,6 @@ interface ApiCountry {
   population: number;
   latlng: number[];
   demonym: string;
-  area: string;
-  gini: string;
   timezones: Array<string>;
   borders: Array<string>;
   nativeName: string;
@@ -26,12 +23,6 @@ interface ApiCountry {
     [key: string]: string;
   };
   flag: string;
-  regionalBlocs: Array<{
-    acronym: string;
-    name: string;
-    otherAcronyms: Array<string>;
-    otherNames: Array<string>;
-  }>;
   cioc: string;
 }
 

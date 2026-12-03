@@ -1,6 +1,6 @@
 import { ref } from 'vue';
 import { CountriesData } from '@/core/domain/models/CountriesData';
-import ApiCountriesDataService from '@/core/services/CountriesData/api.restcountriesV3.service';
+import ApiCountriesDataService from '@/core/services/CountriesData/api.CountriesDev.service';
 import { GenericObject } from '@/core/domain/models/GenericObject';
 
 export const countriesDataManager = (): GenericObject => {
@@ -14,11 +14,8 @@ export const countriesDataManager = (): GenericObject => {
       hasError.value = false;
       loadingData.value = true;
 
-      const response = await CountriesDataService.getData();
-
-      countriesData.value = response;
-    } catch (e) {
-      console.log(e);
+      countriesData.value = await CountriesDataService.getData();
+    } catch {
       hasError.value = true;
     } finally {
       loadingData.value = false;
